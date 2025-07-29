@@ -77,14 +77,11 @@ async function fetchMetadata(url) {
 
 async function loadHighlights() {
   const container = document.getElementById("highlights");
-  container.innerHTML = ""; // clear
+  container.innerHTML = "";
 
-  for (const url of highlightsData) {
-    const meta = await fetchMetadata(url);
-    if (!meta) continue;
-
+  const metas = await Promise.all(highlightsData.map(fetchMetadata));
+  metas.filter(Boolean).forEach(meta => {
     const imageUrl = meta.image || "https://via.placeholder.com/400x200?text=No+Image";
-
     const card = document.createElement("div");
     card.className = "highlight-card";
     card.innerHTML = `
@@ -96,8 +93,9 @@ async function loadHighlights() {
       </div>
     `;
     container.appendChild(card);
-  }
+  });
 }
+
 
 // REPOSITORIES
 
