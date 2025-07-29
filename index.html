@@ -1,41 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Versath</title>
-    <link rel="stylesheet" href="src/styles.css">
-    <script type="text/javascript" src="src/main.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="My GitHub portfolio. View projects, contributions, and profile details.">
+  <title>Versath</title>
+  <link rel="icon" href="https://github.com/${username}.png" />
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <header class="topbar">
-        <button type="button" id="menu-btn" class="menu-btn">☰</button>
-        <h1>VERSATH</h1>
-    </header>
-    <div id="sidebar" class="sidebar">
+  <header class="hero">
+    <h1 class="hero-title">🛡️ THE HALL</h1>
+    <p class="hero-subtitle">.</p>
+  </header>
 
+  <main>
+    <div class="tabs">
+      <button class="tab-button active" data-tab="highlights">🌟 Highlights</button>
+      <button class="tab-button" data-tab="repos">📦 Repos</button>
+      <button class="tab-button" data-tab="profile">Profile</button>
+    </div>
 
+    <section id="highlights" class="tab-content active">
+      <h2>🌟 Highlights</h2>
+      </div>
+    </section>
+
+    <section id="repos" class="tab-content">
+      <h2>📦 Repositories</h2>
+      <div id="repo-list" class="repo-list"></div>
+    </section>
+
+    <div id="profile" class="tab-content">
+      <header>
+        <img id="avatar" alt="GitHub Avatar" />
+        <h1 id="name">Loading...</h1>
+        <p id="bio"></p>
+        <div id="socials"></div>
+      </header>
     </div>
-    <div class="space">
-        <img class="bg-logo" src="assets/link.svg"></img>
-        <div class="content">
-            <div class="left-content">
-                
-            </div>
-            <div class="central-content">
-                <h2>Links</h2>
-                <input type="text" id="search" placeholder="Search items..." />
-                <ul id="linkList">
-                    <li><a href="https://html-preview.github.io/?url=https://github.com/Vexn137/SpaceV/blob/main/spacev2/game_page/index.html">Space X</a></li>
-                    <li><a href="https://html-preview.github.io/?url=https://github.com/Vexn137/TopDown/blob/main/topdown/game_page/index.html">Topdown</a></li>
-                    <li><a href="https://html-preview.github.io/?url=https://github.com/Vexn137/QR-Code-Generator/blob/main/index.html">QR Code Generator</a></li>
-                    <li><a href="">- - - - -</a></li>
-                </ul>
-            </div>
-            <div class="right-content">
-                
-            </div>
-        </div>
-    </div>
+  </main>
+
+  <footer>
+    <p>Made with ❤️ using GitHub API</p>
+  </footer>
+  
+  <script src="script.js"></script>
 </body>
 </html>
